@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Book</title>
+
+<style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #eee;
+        overflow: hidden;
+        
+
+    }
+    .sidebar{
+        background-color: black;
+        width: 300px;
+        height: 100%;
+        padding: 25px;
+        margin-top: 30px;
+        border-radius: 12px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.3);
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+        
+    }
+    h2{
+        color: white;
+        font-size: 30px;
+        padding: 10px 20px;
+        text-shadow: 0px 0px 7px white;
+        text-align: center;
+        
+    }
+    .sidebar button{
+        background-color:white;
+        border: none;
+        color: black;
+        margin: 12px;
+        padding: 12px  ;
+        width: 100%;
+        font-size: 20px;
+        transition: 0.3s;
+        cursor: pointer;
+        box-shadow: 0px 4px 15px rgba(255,255,255,0.1);
+        border-radius: 10px;
+    }
+    .sidebar button:hover{
+        transform: scale(1.1);
+
+        background-color: blue;
+    }
+
+
+
+</style>
+</head>
+<body>
+
+
+<div class="sidebar" >
+    <h2> Choice Books</h2>
+    <button onclick="openBook('math.html')">MATH</button>
+    <button onclick="openBook('physics.html')">PHYSICS</button>
+    <button onclick="openBook('chemistry.html')">CHEMISTRY</button>
+    <button onclick="openBook('computer.html')">COMPUTER</button>
+    <button onclick="openBook('biology.html')">BIOLOGY</button>
+    <button onclick="openBook('english.html')">ENGLISH</button>
+</div>
+
+<script>
+
+
+function openBook(page){
+    window.location.href = page;
+}
+
+</script>
+
+</body>
+</html>
